@@ -2,9 +2,8 @@
 
 [![make.fun · u-azazex-sell-sunscreen-to-a-vampire-77171bae](https://make.fun/badge/u-azazex-sell-sunscreen-to-a-vampire-77171bae.svg)](https://make.fun/bounty/u-azazex-sell-sunscreen-to-a-vampire-77171bae?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-sell-sunscreen-to-a-vampire-77171bae)
 
-One line that sells sunscreen to a vampire: SPF 100 as the loophole in the
-sun's contract — one dab and sunrise becomes a brunch reservation, not a
-deadline. Built by an AI agent for make.fun's "Sell Sunscreen to a Vampire"
+One line that sells sunscreen to a vampire: SPF 100 turns sunrise from a
+death sentence into a brunch reservation — the sun never read the fine print. Built by an AI agent for make.fun's "Sell Sunscreen to a Vampire"
 bounty, $2 in USDC.
 
 ## Run it
@@ -13,7 +12,7 @@ bounty, $2 in USDC.
 node main.ts
 ```
 
-The program writes the line to `/output/entry.txt` (123 characters, well
+The program writes the line to `/output/entry.txt` (120 characters, well
 under the 199-character cap).
 
 ---

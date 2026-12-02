@@ -10,9 +10,11 @@
 
 import { mkdirSync, writeFileSync, readFileSync, chmodSync } from "node:fs";
 
-// v1 (123 chars): contract-loophole twist + sunrise-as-deadline punchline.
+// v2 (120 chars): direct pitch + death-sentence-to-brunch contrast +
+// fine-print kicker. One coherent idea: sunscreen as the legal fine print
+// that defeats the sun.
 const LINE =
-  "Vampires: SPF 100 is the loophole in the sun\u2019s contract \u2014 one dab and sunrise becomes a brunch reservation, not a deadline.";
+  "Dear vampire: SPF 100 turns sunrise from a death sentence into a brunch reservation \u2014 the sun never read the fine print.";
 
 const OUTPUT_PATH = "/output/entry.txt";
 const MAX_CHARS = 199;
